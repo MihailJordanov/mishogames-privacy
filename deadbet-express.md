@@ -50,5 +50,5 @@ This Privacy Policy may be updated to reflect changes to the game, its functiona
 
 For privacy-related questions or requests, please contact:
 
-Misho Games  
-Email: [YOUR SUPPORT EMAIL]
+MishoGames  
+Email: momolinobg@gmail.com
